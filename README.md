@@ -17,6 +17,3 @@
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Elite-Do-Hacks&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=Elite-Do-Hacks&icon=2&color=6)](https://visitcount.itsvg.in)
